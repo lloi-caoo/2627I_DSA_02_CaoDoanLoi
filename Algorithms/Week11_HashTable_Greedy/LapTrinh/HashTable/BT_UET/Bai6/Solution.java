@@ -42,12 +42,14 @@ public class Solution {
 
             tree.add(current);
 
+            // mid la ptu ơ giua ben phai neu chan
+            // mid la ptu ơ giua neu le
             if (oldSize == 0) {
                 mid = current;
             } else if (oldSize % 2 == 0
                     && current.compareTo(mid) < 0) {
                 // Số phần tử đổi từ chẵn sang lẻ
-                mid = tree.lower(mid);
+                mid = tree.lower(mid);   // mid chi thay doi khi current < oldmid
             } else if (oldSize % 2 == 1
                     && current.compareTo(mid) > 0) {
                 // Số phần tử đổi từ lẻ sang chẵn
